@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f0c29">
+<title>سعيد كورس لتعلم البرمجة</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;min-height:100vh;color:#fff;font-family:'Segoe UI',Tahoma,Arial,sans-serif;background:radial-gradient(circle at 15% 0%,rgba(239,68,68,.75) 0%,transparent 42%),radial-gradient(circle at 85% 10%,rgba(250,204,21,.65) 0%,transparent 40%),radial-gradient(circle at 10% 55%,rgba(34,197,94,.65) 0%,transparent 42%),radial-gradient(circle at 90% 75%,rgba(59,130,246,.8) 0%,transparent 45%),#0f0c29;background-attachment:fixed}
+.wrap{max-width:680px;margin:0 auto;padding:28px 16px 60px}
+.hero{text-align:center;padding:20px 0 26px}
+.logo{width:72px;height:72px;margin:0 auto 14px;border-radius:22px;display:flex;align-items:center;justify-content:center;font-size:36px;background:linear-gradient(135deg,#ef4444,#facc15,#22c55e,#3b82f6);box-shadow:0 10px 30px rgba(0,0,0,.45)}
+.hero h1{margin:0;font-size:28px;font-weight:800}
+.hero .sub{margin:10px auto 0;max-width:460px;font-size:16px;line-height:1.7;color:#eef2ff}
+.glass{background:rgba(15,12,41,.55);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(14px);border-radius:22px;padding:18px;margin-bottom:16px}
+.glass p{margin:0 0 12px;color:#eef2ff;line-height:1.7}
+input{width:100%;padding:16px 18px;font-size:18px;color:#fff;background:rgba(255,255,255,.12);border:1.5px solid rgba(255,255,255,.25);border-radius:16px;outline:none;margin-bottom:12px}
+input::placeholder{color:#dbeafe}
+input:focus{border-color:#facc15;box-shadow:0 0 0 4px rgba(250,204,21,.25)}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+button{font-family:inherit;font-size:16px;font-weight:700;color:#fff;border:0;border-radius:14px;padding:13px 18px;cursor:pointer}
+button:active{transform:scale(.96)}
+.primary{background:linear-gradient(90deg,#ef4444,#facc15,#22c55e,#3b82f6);flex:1;min-width:120px;color:#111}
+.red{background:#ef4444}.yellow{background:#facc15;color:#111}.green{background:#22c55e}.blue{background:#3b82f6}
+.googleBtn{background:#fff;color:#111;flex:1;min-width:180px;display:flex;align-items:center;justify-content:center;gap:12px;font-size:18px;padding:16px 18px}
+.googleBtn svg{width:30px;height:30px;flex:0 0 30px}
+.item{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:14px;margin-bottom:10px}
+.item .name{font-weight:700;word-break:break-word}
+.item .path{font-size:12.5px;color:#bfdbfe;direction:ltr;text-align:right;margin-top:4px;word-break:break-all}
+pre{margin:10px 0 0;padding:10px;border-radius:12px;background:rgba(0,0,0,.4);font-size:13px;max-height:160px;overflow:auto;white-space:pre-wrap;direction:ltr;text-align:left}
+mark{background:#facc15;color:#111;border-radius:4px;padding:0 2px}
+.hidden{display:none!important}
+#status,#loginStatus{margin-top:12px;font-size:14px;color:#fef9c3;line-height:1.7}
+.count{font-weight:700;margin-bottom:12px}
+.empty{text-align:center}
+.step{font-weight:800;font-size:17px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700;color:#facc15;padding:6px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="hero">
+<div class="logo">🔎</div>
+<h1>سعيد كورس لتعلم البرمجة</h1>
+<div class="sub">محرك بحث ذكي فتليفونك، مع بحث جوجل، و20 تمرين ديال الكود بالشرح، و20 كونكور الأجل ديالهم قريب.</div>
+</div>
+
+<section class="glass" id="googleBox">
+<div class="step">🌐 البحث في جوجل</div>
+<p>بغيتي تقلب في جوجل نيشان؟ كتب هنا وورك، بلا حساب بلا مجلد بلا تسنى.</p>
+<form action="https://www.google.com/search" method="get" target="_blank">
+<input type="text" name="q" id="gq" placeholder="اكتب شنو بغيتي تقلب عليه في جوجل...">
+<div class="row">
+<button type="submit" class="googleBtn">
+<svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 8 3l5.7-5.7C34.3 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 8 3l5.7-5.7C34.3 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.3-2.3 4.3-4.1 5.6l6.2 5.2C36.9 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg>
+<span>🔍 قلب في جوجل</span>
+</button>
+</div>
+</form>
+</section>
+
+<section id="loginBox" class="glass">
+<p>🔐 دخل الإيميل والكود السري ديالك (4 حتى 8 أرقام).<br>أول مرة؟ صايب كود جديد واحفظو، حيت بلا بيه ما غاديش تقدر تدخل مرة أخرى.</p>
+<input type="email" id="emailInput" placeholder="example@email.com" autocomplete="email">
+<input type="password" id="pinInput" placeholder="الكود السري PIN" inputmode="numeric" maxlength="8">
+<div class="row"><button class="primary" onclick="login()">دخول / إنشاء حسابي</button></div>
+<div id="loginStatus"></div>
+</section>
+
+<section id="appBox" class="hidden">
+<div class="glass">
+<p id="welcome"></p>
+<div id="step1">
+<div class="step">الخطوة 1: اختار المجلد ولا الملفات 📁</div>
+<p>بغيتي تقلب في تليفونك؟ خاصك تدخل الملفات اللولين، عاد غادي يطلع ليك البحث.</p>
+<div class="row">
+<button class="blue" onclick="pickFolder()">📁 مجلد</button>
+<button class="green" onclick="pickFiles()">📄 ملفات</button>
+</div>
+</div>
+<div id="step2" class="hidden">
+<div class="step">الخطوة 2: اكتب الاسم ولا الكلمة اللي بغيتي 🔎</div>
+<input type="text" id="q" placeholder="اكتب أي موضوع أو كلمة...">
+<div class="row">
+<button class="primary" onclick="search()">بحث في ملفاتي</button>
+<button class="blue" onclick="pickFolder()">📁 مجلد آخر</button>
+<button class="green" onclick="pickFiles()">📄 ملفات أخرى</button>
+</div>
+</div>
+<div class="row">
+<button class="yellow" onclick="lock()">🔒 قفل</button>
+<button class="red" onclick="logout()">خروج</button>
+</div>
+<div id="status"></div>
+<input type="file" id="filesInput" multiple class="hidden">
+</div>
+<div class="glass hidden" id="results"></div>
+<div class="glass" id="exercisesBox"></div>
+<div class="glass" id="concoursBox"></div>
+</section>
+</div>
+
+<script>
+let userEmail='',indexed=[];
+const textExt=['txt','md','html','htm','css','js','json','py','java','c','cpp','cs','php','xml','csv','log','ts','sql'];
+const $=id=>document.getElementById(id);
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ext=n=>n.split('.').pop().toLowerCase();
+function setStatus(t){$('status').textContent=t}
+
+const exercises=[
+["1. طبع مرحبا","طبع كلمة مرحبا في Python","print('مرحبا')","print كتطبع أي حاجة بين القوسين."],
+["2. جمع جوج أعداد","احسب 7 + 5 وطبع النتيجة","print(7 + 5)  # 12","علامة + كتجمع الأعداد."],
+["3. المتغير","خزن اسمك في متغير وطبعو","name = 'Said'\nprint(name)","المتغير بحال صندوق كنخزنو فيه قيمة."],
+["4. واش العدد زوجي؟","اكتب شرط كيقول واش 10 زوجي","n = 10\nif n % 2 == 0:\n    print('زوجي')","% هي باقي القسمة، إلا كان 0 العدد زوجي."],
+["5. حلقة من 1 حتى 5","طبع الأعداد من 1 حتى 5","for i in range(1, 6):\n    print(i)","range(1,6) كتعطي 1 حتى 5، ما كتوصلش 6."],
+["6. جدول الضرب","طبع جدول ضرب 3","for i in range(1, 11):\n    print(3, 'x', i, '=', 3*i)","الحلقة كتعاود نفس العملية 10 مرات."],
+["7. أكبر عدد","لقى أكبر عدد في لائحة","nums = [4, 9, 2, 15]\nprint(max(nums))  # 15","max كترجع أكبر قيمة في اللائحة."],
+["8. مجموع لائحة","احسب مجموع [1,2,3,4]","print(sum([1,2,3,4]))  # 10","sum كتجمع عناصر اللائحة كاملين."],
+["9. دالة التربيع","صايب دالة كترجع مربع العدد","def square(n):\n    return n * n\nprint(square(6))  # 36","def كتصايب دالة، وreturn كترجع النتيجة."],
+["10. عكس كلمة","اعكس كلمة python","word = 'python'\nprint(word[::-1])  # nohtyp","[::-1] كتقرا الكلمة من الأخير للأول."],
+["11. عد الحروف","شحال من حرف في كلمة Said؟","print(len('Said'))  # 4","len كتحسب الطول."],
+["12. واش الكلمة فيها حرف؟","واش حرف a كاين في Said؟","print('a' in 'Said')  # True","in كتقلب واش الحاجة كاينة لداخل."],
+["13. لائحة الأسماء","زيد اسم للائحة وطبعها","names = ['Ali','Sara']\nnames.append('Omar')\nprint(names)","append كتزيد عنصر في آخر اللائحة."],
+["14. القاموس","خزن اسم وعمر وطبعهم","user = {'name':'Said','age':30}\nprint(user['name'], user['age'])","القاموس كيخزن مفتاح وقيمة."],
+["15. حلقة while","طبع من 5 حتى 1","n = 5\nwhile n >= 1:\n    print(n)\n    n -= 1","while كتعاود حتى يولي الشرط غلط."],
+["16. الأعداد الزوجية","طبع الزوجيين من 1 حتى 10","for i in range(1,11):\n    if i % 2 == 0:\n        print(i)","كنجمعو الحلقة مع الشرط."],
+["17. تحويل النص لعدد","حول '25' لعدد وزيد عليه 5","n = int('25')\nprint(n + 5)  # 30","int كتحول النص لعدد صحيح."],
+["18. زر في HTML","صايب زر كيقول مرحبا ملي تورك عليه","<button onclick=\"alert('مرحبا')\">ورك هنا</button>","onclick كتنفذ الكود ملي كتورك على الزر."],
+["19. تغيير نص بـ JavaScript","بدل نص عنصر عندو id=msg","document.getElementById('msg').textContent = 'تبدل النص';","getElementById كيجيب العنصر، وtextContent كيبدل النص ديالو."],
+["20. بحث في لائحة بـ JavaScript","قلب على كلمات فيهم حرف a","let words=['Ali','Omar','Sara'];\nconsole.log(words.filter(w=>w.includes('a')));","filter كتخلي غير اللي كيحققو الشرط، وincludes كتقلب لداخل الكلمة."]
+];
+
+const concours=[
+["وزارة الصحة: 20 مهندس دولة","28 دجنبر 2026 - 16:30"],
+["جماعة بني إيدر (تطوان): 3 مناصب","28 دجنبر 2026"],
+["وزارة الأسرة: مساعد تقني سائق (1)","28 دجنبر 2026"],
+["الوكالة الحضرية الحسيمة: 4 مناصب","28 دجنبر 2026"],
+["OFPPT: مسيرو مشاريع (4)","28 دجنبر 2026"],
+["بنك المغرب: 6 مناصب بالرباط","29 دجنبر 2026"],
+["العمران الرباط: مهندس طبوغرافي (1)","29 دجنبر 2026"],
+["وزارة العدل: 140 تقني من الدرجة الثالثة","29 دجنبر 2026"],
+["وزارة العدل: 120 محرر قضائي","29 دجنبر 2026"],
+["وزارة العدل: 20 متصرف من الدرجة الثانية","29 دجنبر 2026"],
+["الصحة درعة تافيلالت: 10 صيادلة","30 دجنبر 2026 - 16:30"],
+["الصحة درعة تافيلالت: 6 أطباء أسنان","30 دجنبر 2026 - 16:30"],
+["جماعة الرميلة (بولمان): منصبان","30 دجنبر 2026"],
+["وزارة الصحة: 100 متصرف من الدرجة الثانية","31 دجنبر 2026 - 16:30"],
+["وزارة التجهيز: 10 تقنيين في الأرصاد الجوية","31 دجنبر 2026 - 16:30"],
+["وزارة التجهيز: 10 مهندسي دولة","31 دجنبر 2026 - 16:30"],
+["أطلس أونلاين (لارام): 30 مستشار هاتف","31 دجنبر 2026 - 16:30"],
+["الوكالة الوطنية للموانئ: إطار مالي (1)","31 دجنبر 2026"],
+["أطلس مولتي سيرفيس: 115 تقني طيران","1 يناير 2027"],
+["الوكالة الوطنية للمياه والغابات: 45 منصب","5 يناير 2027 - 16:30"]
+];
+
+function renderContent(){
+let h='<div class="step">💻 20 تمرين ديال الكود بالشرح</div>';
+exercises.forEach(function(e){
+h+='<div class="item"><div class="name">'+e[0]+'</div><p>'+e[1]+'</p><details><summary>شوف الحل والشرح</summary><pre>'+esc(e[2])+'</pre><p>'+e[3]+'</p></details></div>';
+});
+$('exercisesBox').innerHTML=h;
+let c='<div class="step">📢 20 كونكور الأجل ديالهم قريب</div><p>تأكد ديما من الإعلان الرسمي في emploi-public.ma قبل ما تترشح، حيت الشروط والوثائق كيتبدلو من كونكور لكونكور.</p>';
+concours.forEach(function(x,i){
+c+='<div class="item"><div class="name">'+(i+1)+'. '+x[0]+'</div><div>⏰ آخر أجل: '+x[1]+'</div></div>';
+});
+c+='<div class="row"><button class="primary" onclick="window.open(\'https://www.emploi-public.ma\',\'_blank\')">🌐 بوابة التشغيل العمومي</button></div>';
+$('concoursBox').innerHTML=c;
+}
+
+async function hashPin(email,pin){
+const data=new TextEncoder().encode(email+'|said-course|'+pin);
+const buf=await crypto.subtle.digest('SHA-256',data);
+return [...new Uint8Array(buf)].map(b=>b.toString(16).padStart(2,'0')).join('');
+}
+async function login(){
+const email=$('emailInput').value.trim().toLowerCase();
+const pin=$('pinInput').value.trim();
+if(!email.includes('@')||!email.includes('.')){$('loginStatus').textContent='دخل إيميل صحيح';return}
+if(!/^\d{4,8}$/.test(pin)){$('loginStatus').textContent='الكود خاصو يكون من 4 حتى 8 أرقام';return}
+const key='saidUser:'+email,saved=localStorage.getItem(key),hash=await hashPin(email,pin);
+if(!saved){localStorage.setItem(key,hash);$('loginStatus').textContent='تصايب حسابك. احفظ الكود ديالك مزيان.'}
+else if(saved!==hash){$('loginStatus').textContent='❌ الكود غلط. هاد الحساب ديال صاحبو، ما يمكنش تدخل ليه.';return}
+userEmail=email;$('pinInput').value='';showApp();
+}
+function lock(){
+indexed=[];$('appBox').classList.add('hidden');$('results').classList.add('hidden');
+$('step2').classList.add('hidden');$('step1').classList.remove('hidden');$('q').value='';
+$('loginBox').classList.remove('hidden');
+$('loginStatus').textContent='🔒 تقفل الحساب. دخل الكود باش تكمل.';
+}
+function logout(){lock();userEmail='';$('emailInput').value=''}
+function showApp(){
+$('loginBox').classList.add('hidden');$('appBox').classList.remove('hidden');
+$('welcome').textContent='مرحبا '+userEmail+' 👋 هادا حسابك بوحدك.';
+setStatus('اختار مجلد باش تقلب في ملفاتك، ولا نزل لتحت للتمارين والكونكورات. جوجل راه لفوق ديما باين.');
+}
+function googleIt(){
+const q=($('q').value.trim()||$('gq').value.trim());
+if(!q){$('gq').focus();return}
+window.open('https://www.google.com/search?q='+encodeURIComponent(q),'_blank');
+}
+function readyToSearch(){
+if(indexed.length===0){
+$('step2').classList.add('hidden');$('step1').classList.remove('hidden');
+setStatus('ما تختر حتى ملف. عاود اختار مجلد ولا ملفات.');return;
+}
+$('step1').classList.add('hidden');$('step2').classList.remove('hidden');
+$('results').classList.add('hidden');
+setStatus('✅ تفهرس '+indexed.length+' ملف. دابا كتب الاسم ولا الكلمة وقلب.');
+$('q').focus();
+}
+async function addFile(file,path){
+const item={name:file.name,path:path||file.name,file:file,text:''};
+if(textExt.includes(ext(file.name))&&file.size<2*1024*1024){try{item.text=await file.text()}catch(e){}}
+indexed.push(item);
+}
+async function walk(dir,base){
+for await(const [name,h] of dir.entries()){
+if(h.kind==='file') await addFile(await h.getFile(),base+'/'+name);
+else await walk(h,base+'/'+name);
+}
+}
+async function pickFolder(){
+if(window.showDirectoryPicker){
+try{
+const dir=await window.showDirectoryPicker();
+indexed=[];setStatus('كنقرا المجلد...');
+await walk(dir,dir.name);readyToSearch();
+}catch(e){setStatus('تلغى الاختيار. اختار مجلد باش تكمل.')}
+return;
+}
+const inp=document.createElement('input');
+inp.type='file';inp.multiple=true;inp.webkitdirectory=true;
+inp.onchange=async()=>{
+indexed=[];setStatus('كنقرا الملفات...');
+for(const f of inp.files) await addFile(f,f.webkitRelativePath);
+readyToSearch();
+};
+inp.click();
+}
+function pickFiles(){$('filesInput').click()}
+function highlight(text,q){
+const i=text.toLowerCase().indexOf(q.toLowerCase());
+if(i<0) return esc(text);
+return esc(text.slice(0,i))+'<mark>'+esc(text.slice(i,i+q.length))+'</mark>'+esc(text.slice(i+q.length));
+}
+function search(){
+if(indexed.length===0){readyToSearch();return}
+const q=$('q').value.trim(),box=$('results');
+if(!q){setStatus('كتب الاسم ولا الكلمة اللول، عاد ورك على بحث.');return}
+const ql=q.toLowerCase();
+const found=indexed.filter(it=>it.name.toLowerCase().includes(ql)||it.path.toLowerCase().includes(ql)||(it.text&&it.text.toLowerCase().includes(ql)));
+box.classList.remove('hidden');
+if(!found.length){
+box.innerHTML='<div class="empty"><p>ما لقيت والو فالملفات اللي اخترتي على "'+esc(q)+'".</p><div class="row"><button class="googleBtn" onclick="googleIt()">🔍 قلب في جوجل</button></div></div>';
+return;
+}
+box.innerHTML='<div class="count">لقيت '+found.length+' نتيجة</div>';
+found.slice(0,50).forEach(it=>{
+const d=document.createElement('div');d.className='item';
+let snip='';
+if(it.text){
+const i=it.text.toLowerCase().indexOf(ql);
+if(i>=0) snip='<pre>'+highlight(it.text.substring(Math.max(0,i-60),i+160),q)+'</pre>';
+}
+d.innerHTML='<div class="name">'+esc(it.name)+'</div><div class="path">'+esc(it.path)+'</div>'+snip;
+const row=document.createElement('div');row.className='row';
+const b=document.createElement('button');b.className='blue';b.textContent='فتح';
+b.onclick=()=>window.open(URL.createObjectURL(it.file),'_blank');
+row.appendChild(b);d.appendChild(row);box.appendChild(d);
+});
+}
+
+document.addEventListener('DOMContentLoaded',()=>{
+renderContent();
+$('filesInput').onchange=async ev=>{
+indexed=[];setStatus('كنقرا الملفات...');
+for(const f of ev.target.files) await addFile(f,f.name);
+readyToSearch();
+};
+$('q').addEventListener('keydown',e=>{if(e.key==='Enter')search()});
+$('pinInput').addEventListener('keydown',e=>{if(e.key==='Enter')login()});
+});
+</script>
+</body>
+</html>
